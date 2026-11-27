@@ -22,11 +22,10 @@ ii) Set IB and vary VCE in regular intervals of steps and note down the correspo
 iii) Plot the graph: VCE vs IC for a constant IB.
 
 circuit diagram:
-
+<img width="1920" height="1080" alt="Screenshot (57)" src="https://github.com/user-attachments/assets/93ab29dd-56e0-4abf-8679-f2998ab0b427" />
 
 simulation result:
-
-
+<img width="1920" height="1080" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/d669c256-68a2-4845-ba06-9fd275d61e81" />
 
 Result:
 Thus the Transistor characteristics of CE amplifier was determined by simulation using LTspice.
